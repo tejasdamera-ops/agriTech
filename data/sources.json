@@ -1,0 +1,173 @@
+[
+  {
+    "name": "ICAR-CRIDA Telangana district contingency plans",
+    "url": "https://icar-crida.res.in/CP/Telangana/AP8-Mahabubnagar%2031.1.11.pdf",
+    "accessed": "2026-12-19",
+    "license": "Public advisory, reuse license unspecified",
+    "coverage": "Telangana district crop and soil guidance",
+    "status": "Source for broad additional crop screening",
+    "limitations": "Simplified screening. No parcel-level calibration or financial coverage."
+  },
+  {
+    "name": "AGMARKNET / data.gov.in historical mandi prices",
+    "url": "https://data.gov.in/resource/variety-wise-daily-market-prices-data-commodity",
+    "accessed": "2026-12-19",
+    "license": "Government Open Data License–India",
+    "coverage": "Five Telangana district areas; 102 normalized market names; 2001-12-20 to 2026-12-18; 422,733 accepted observations",
+    "status": "Observed archive verified through official historical API; trained price model",
+    "limitations": "Reporting gaps and market-name/variety changes; paddy records end in November 2025 in this export. Historical seasonal estimates explicitly identify broader reference scope and reporting date."
+  },
+  {
+    "name": "AGMARKNET current daily prices",
+    "url": "https://data.gov.in/resource/current-daily-price-various-commodities-various-markets-mandi",
+    "accessed": "2026-12-19",
+    "license": "Government Open Data License–India",
+    "coverage": "Latest Telangana wholesale mandi reports",
+    "status": "Official API verified with configured key",
+    "limitations": "Report dates and commodities vary by market. Missing reports remain unavailable; last successful results are marked stale if refresh fails."
+  },
+  {
+    "name": "Telangana Socio Economic Outlook 2026, Fig 5.15",
+    "url": "https://www.telangana.gov.in/wp-content/uploads/2026/08/Socio-Economic-Outlook-2026.pdf#page=88",
+    "accessed": "2026-12-18",
+    "license": "Government publication; reuse terms not verified",
+    "coverage": "Telangana, 2023–24 and 2024–25",
+    "status": "State yield values transcribed",
+    "limitations": "Two annual averages, no district or farm prediction; cotton kapas; chillies verify dry product basis."
+  },
+  {
+    "name": "DES district Area-Production-Yield (APY) statistics, Telangana region",
+    "url": "https://data.desagri.gov.in/website/crops-apy-report-web",
+    "accessed": "2026-12-19",
+    "license": "Government Open Data License–India (verify on DES export); retrieved via unofficial GitHub mirror github.com/codeMaster-2004/Analying-Crop-Production-Across-India (APY.csv), SHA-256 in data/raw/apy_telangana.json",
+    "coverage": "9 undivided Telangana districts (+ post-2016 districts) × paddy/rice, maize, cotton lint, dry chillies, groundnut; Kharif and Rabi 1997–2019",
+    "status": "Observed; downloaded and used to train the district yield model",
+    "limitations": "Mirror not verified against the live DES portal; 1997–2012 rows reported under Andhra Pradesh; Oct 2016 district reorganisation changes coverage under same names; units differ by crop (rice milled, cotton bales) so the model uses unit-free ratios. No data after crop year 2019."
+  },
+  {
+    "name": "Open-Meteo long reanalysis 1997–2020 (yield-model weather)",
+    "url": "https://open-meteo.com/en/docs/historical-weather-api",
+    "accessed": "2026-12-19",
+    "license": "CC BY 4.0 data; free non-commercial API subject to terms",
+    "coverage": "9 Telangana district centres, daily mean/max temperature, precipitation, FAO ET0",
+    "status": "Downloaded; season aggregates used as yield-model features",
+    "limitations": "Single grid point per district; gridded reanalysis, not station observations."
+  },
+  {
+    "name": "ICAR Kharif Agro Advisories 2025, Telangana",
+    "url": "https://icar.gov.in/sites/default/files/2025-10/ICAR-En-Kharif-Agro-Advisories-for-Farmers-2025.pdf#page=259",
+    "accessed": "2026-12-18",
+    "license": "Government publication; reuse terms unverified",
+    "coverage": "Telangana crop advisories",
+    "status": "Qualitative guidance",
+    "limitations": "Variety, soil moisture, sowing window and irrigation vary."
+  },
+  {
+    "name": "PJT Agricultural University weather bulletin",
+    "url": "https://www.pjtau.edu.in/files/amadvise/2024/pjtsau-weather-bulletin-2024-052.pdf#page=9",
+    "accessed": "2026-12-18",
+    "license": "Public advisory; reuse terms unverified",
+    "coverage": "Telangana",
+    "status": "Qualitative guidance",
+    "limitations": "Season-specific, no farm-level validation."
+  },
+  {
+    "name": "Telangana crop estimation survey",
+    "url": "https://ecostat.telangana.gov.in/crop_estimation_survey.html",
+    "accessed": "2026-12-18",
+    "license": "Government publication",
+    "coverage": "Telangana district/state",
+    "status": "Research reference",
+    "limitations": "District-level input files not obtained."
+  },
+  {
+    "name": "Agricultural Statistics at a Glance 2022, production costs",
+    "url": "https://desagri.gov.in/wp-content/uploads/2023/05/Agricultural-Statistics-at-a-Glance-2022.pdf#page=147",
+    "accessed": "2026-12-18",
+    "license": "Government publication",
+    "coverage": "India, historical A2+FL per quintal",
+    "status": "Research reference",
+    "limitations": "Not recent Telangana cultivation expenses per acre; planner uses editable synthetic budget assumptions."
+  },
+  {
+    "name": "FAO irrigation manual, water requirements",
+    "url": "https://www.fao.org/4/S2022E/s2022e07.htm",
+    "accessed": "2026-12-18",
+    "license": "FAO publication; reuse terms unverified",
+    "coverage": "General indicative crop evapotranspiration requirements",
+    "status": "Water range reference",
+    "limitations": "Water needs include effective rainfall and irrigation; paddy field water application may exceed evapotranspiration."
+  },
+  {
+    "name": "TNAU maize climate requirements",
+    "url": "https://agritech.tnau.ac.in/pdf/AGRICULTURE.pdf#page=115",
+    "accessed": "2026-12-18",
+    "license": "University publication",
+    "coverage": "General maize climate range",
+    "status": "Reference",
+    "limitations": "Local crop varieties and growth stages vary."
+  },
+  {
+    "name": "TNAU groundnut climate requirements",
+    "url": "https://agritech.tnau.ac.in/agriculture/Crop-improvement%20-1.html",
+    "accessed": "2026-12-18",
+    "license": "University publication",
+    "coverage": "General groundnut temperature range",
+    "status": "Reference",
+    "limitations": "Tamil Nadu agronomy; temperature range used as an indicative screening prior."
+  },
+  {
+    "name": "TNAU chilli climate requirements",
+    "url": "https://agritech.tnau.ac.in/horticulture/pdf/tech_bulletin/national/Checklist-of-Commercial-Varieties-of-Vegetables.pdf#page=144",
+    "accessed": "2026-12-18",
+    "license": "University publication",
+    "coverage": "General chilli suitable temperature",
+    "status": "Reference",
+    "limitations": "Variety and growth stage dependent."
+  },
+  {
+    "name": "FAO cotton climate guidance",
+    "url": "https://www.fao.org/fileadmin/templates/est/AAACP/eastafrica/reports/Final_Cotton_Modules_3.pdf#page=23",
+    "accessed": "2026-12-18",
+    "license": "FAO publication",
+    "coverage": "Indicative cotton growth-stage temperature",
+    "status": "Reference",
+    "limitations": "East African manual; used as broad temperature guidance with Telangana planting advisory."
+  },
+  {
+    "name": "FAO climate and rice reference",
+    "url": "https://www.fao.org/fileadmin/templates/rap/files/meetings/2013/130409-report.pdf#page=56",
+    "accessed": "2026-12-18",
+    "license": "FAO publication",
+    "coverage": "Indicative rice climate",
+    "status": "Reference",
+    "limitations": "General climate table, variety and regional conditions vary."
+  },
+  {
+    "name": "Open-Meteo weather and historical reanalysis",
+    "url": "https://open-meteo.com/en/docs/historical-weather-api",
+    "accessed": "2026-12-18",
+    "license": "CC BY 4.0 data; free non-commercial API subject to terms",
+    "coverage": "Five Telangana district centres, 2021–2025 (9,130 daily and 300 monthly records)",
+    "status": "Downloaded historical reanalysis; live forecast and archive verified",
+    "limitations": "Gridded reanalysis, not local station or future seasonal forecast; historical weather informs suitability, not synthetic price training."
+  },
+  {
+    "name": "Synthetic demo market and cost assumptions",
+    "url": null,
+    "accessed": "2026-12-18",
+    "license": "Project-generated demo",
+    "coverage": "Illustrative Telangana market labels; 2010–2026",
+    "status": "Legacy isolated synthetic test/demo fixture; excluded from active observed planner",
+    "limitations": "Never mixed with observed AGMARKNET series. The normal website does not use this dataset for recommendations."
+  },
+  {
+    "name": "Telangana SLTC crop-credit benchmarks FY 2025–26",
+    "url": "https://telanganaslbc.com/wp-content/uploads/SLTC%20Proceedings%20for%20FY%202025-26.pdf",
+    "accessed": "2026-12-19",
+    "license": "Public banking committee proceedings; reuse terms unverified",
+    "coverage": "Paddy, maize, cotton, groundnut and chilli, INR per acre, pages 4–6",
+    "status": "Published ranges; midpoints used as editable investment proxies",
+    "limitations": "Scale of Finance is a crop-credit norm, not measured farm expense; expense component shares are illustrative until entered by farmer."
+  }
+]

@@ -1,0 +1,14 @@
+[
+  ["Sorghum (jowar)", "జొన్న", ["Kharif", "Rabi"], ["Black", "Red", "Loam"], false],
+  ["Pearl millet (bajra)", "సజ్జ", ["Kharif"], ["Red", "Sandy loam"], false],
+  ["Pigeon pea (tur)", "కంది", ["Kharif"], ["Red", "Black", "Loam"], false],
+  ["Green gram (moong)", "పెసర", ["Kharif", "Rabi"], ["Red", "Loam", "Sandy loam"], false],
+  ["Chickpea (chana)", "శనగ", ["Rabi"], ["Black", "Loam"], false],
+  ["Soybean", "సోయాబీన్", ["Kharif"], ["Black", "Loam"], false],
+  ["Sesame (til)", "నువ్వులు", ["Rabi"], ["Red", "Loam", "Sandy loam"], true],
+  ["Sunflower", "పొద్దుతిరుగుడు", ["Rabi"], ["Black", "Loam", "Sandy loam"], false],
+  ["Safflower", "కుసుమ", ["Rabi"], ["Black", "Loam"], false],
+  ["Castor", "ఆముదం", ["Kharif"], ["Red", "Black", "Sandy loam"], false],
+  ["Horse gram", "ఉలవ", ["Kharif"], ["Red", "Sandy loam"], false],
+  ["Mustard", "ఆవాలు", ["Rabi"], ["Loam", "Sandy loam"], true]
+]

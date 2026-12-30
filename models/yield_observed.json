@@ -1,0 +1,3629 @@
+{
+  "provenance": "observed",
+  "task": "District-season yield relative to trailing five-year mean",
+  "selected": "Random Forest (selected features)",
+  "selected_groups": [
+    "kharif_heat",
+    "history"
+  ],
+  "models": [
+    {
+      "model": "Trailing 5-year mean",
+      "groups": [],
+      "validation": {
+        "mape": 19.33,
+        "median_ape": 13.23,
+        "log_rmse": 0.2464,
+        "per_crop_mape": {
+          "chilli": 21.71,
+          "cotton": 29.07,
+          "groundnut": 20.7,
+          "maize": 21.62,
+          "paddy": 8.89
+        },
+        "rows": 539
+      },
+      "test": {
+        "mape": 21.13,
+        "median_ape": 18.37,
+        "log_rmse": 0.3026,
+        "per_crop_mape": {
+          "chilli": 25.69,
+          "cotton": 24.2,
+          "groundnut": 25.59,
+          "maize": 21.81,
+          "paddy": 12.35
+        },
+        "rows": 283
+      }
+    },
+    {
+      "model": "Previous year",
+      "groups": [],
+      "validation": {
+        "mape": 21.85,
+        "median_ape": 14.58,
+        "log_rmse": 0.2856,
+        "per_crop_mape": {
+          "chilli": 24.92,
+          "cotton": 30.49,
+          "groundnut": 21.93,
+          "maize": 24.82,
+          "paddy": 11.78
+        },
+        "rows": 539
+      },
+      "test": {
+        "mape": 21.29,
+        "median_ape": 15.62,
+        "log_rmse": 0.3192,
+        "per_crop_mape": {
+          "chilli": 19.77,
+          "cotton": 33.68,
+          "groundnut": 23.54,
+          "maize": 20.15,
+          "paddy": 15.98
+        },
+        "rows": 283
+      }
+    },
+    {
+      "model": "Ridge (all features)",
+      "kind": "Ridge",
+      "groups": [
+        "history",
+        "area",
+        "kharif_rain",
+        "kharif_dryness",
+        "kharif_heat",
+        "rabi_rain",
+        "rabi_dryness",
+        "rabi_heat",
+        "calendar"
+      ],
+      "validation": {
+        "mape": 22.06,
+        "median_ape": 15.67,
+        "log_rmse": 0.2743,
+        "per_crop_mape": {
+          "chilli": 24.42,
+          "cotton": 30.88,
+          "groundnut": 23.38,
+          "maize": 21.67,
+          "paddy": 14.77
+        },
+        "rows": 539
+      },
+      "test": {
+        "mape": 20.17,
+        "median_ape": 17.18,
+        "log_rmse": 0.2887,
+        "per_crop_mape": {
+          "chilli": 24.57,
+          "cotton": 22.3,
+          "groundnut": 23.43,
+          "maize": 19.92,
+          "paddy": 13.69
+        },
+        "rows": 283
+      }
+    },
+    {
+      "model": "Ridge (selected features)",
+      "kind": "Ridge",
+      "groups": [
+        "kharif_heat"
+      ],
+      "validation": {
+        "mape": 18.77,
+        "median_ape": 14.35,
+        "log_rmse": 0.2401,
+        "per_crop_mape": {
+          "chilli": 22.16,
+          "cotton": 25.9,
+          "groundnut": 20.65,
+          "maize": 18.9,
+          "paddy": 10.32
+        },
+        "rows": 539
+      },
+      "test": {
+        "mape": 21.21,
+        "median_ape": 18.47,
+        "log_rmse": 0.308,
+        "per_crop_mape": {
+          "chilli": 26.25,
+          "cotton": 24.06,
+          "groundnut": 25.3,
+          "maize": 22.22,
+          "paddy": 12.08
+        },
+        "rows": 283
+      }
+    },
+    {
+      "model": "Random Forest (all features)",
+      "kind": "Random Forest",
+      "groups": [
+        "history",
+        "area",
+        "kharif_rain",
+        "kharif_dryness",
+        "kharif_heat",
+        "rabi_rain",
+        "rabi_dryness",
+        "rabi_heat",
+        "calendar"
+      ],
+      "validation": {
+        "mape": 18.98,
+        "median_ape": 14.34,
+        "log_rmse": 0.2469,
+        "per_crop_mape": {
+          "chilli": 21.88,
+          "cotton": 27.85,
+          "groundnut": 21.31,
+          "maize": 18.41,
+          "paddy": 10.43
+        },
+        "rows": 539
+      },
+      "test": {
+        "mape": 19.68,
+        "median_ape": 17.26,
+        "log_rmse": 0.2734,
+        "per_crop_mape": {
+          "chilli": 23.62,
+          "cotton": 22.01,
+          "groundnut": 22.49,
+          "maize": 21.14,
+          "paddy": 12.11
+        },
+        "rows": 283
+      }
+    },
+    {
+      "model": "Random Forest (selected features)",
+      "kind": "Random Forest",
+      "groups": [
+        "kharif_heat",
+        "history"
+      ],
+      "validation": {
+        "mape": 18.42,
+        "median_ape": 14.3,
+        "log_rmse": 0.2386,
+        "per_crop_mape": {
+          "chilli": 21.43,
+          "cotton": 25.16,
+          "groundnut": 20.1,
+          "maize": 19.7,
+          "paddy": 9.58
+        },
+        "rows": 539
+      },
+      "test": {
+        "mape": 20.97,
+        "median_ape": 18.59,
+        "log_rmse": 0.3038,
+        "per_crop_mape": {
+          "chilli": 25.62,
+          "cotton": 23.98,
+          "groundnut": 24.22,
+          "maize": 21.78,
+          "paddy": 12.85
+        },
+        "rows": 283
+      }
+    },
+    {
+      "model": "XGBoost (all features)",
+      "kind": "XGBoost",
+      "groups": [
+        "history",
+        "area",
+        "kharif_rain",
+        "kharif_dryness",
+        "kharif_heat",
+        "rabi_rain",
+        "rabi_dryness",
+        "rabi_heat",
+        "calendar"
+      ],
+      "validation": {
+        "mape": 19.74,
+        "median_ape": 15.24,
+        "log_rmse": 0.2596,
+        "per_crop_mape": {
+          "chilli": 21.79,
+          "cotton": 31.26,
+          "groundnut": 21.52,
+          "maize": 19.0,
+          "paddy": 11.33
+        },
+        "rows": 539
+      },
+      "test": {
+        "mape": 20.62,
+        "median_ape": 18.65,
+        "log_rmse": 0.2897,
+        "per_crop_mape": {
+          "chilli": 25.33,
+          "cotton": 23.8,
+          "groundnut": 23.42,
+          "maize": 21.85,
+          "paddy": 12.26
+        },
+        "rows": 283
+      }
+    },
+    {
+      "model": "XGBoost (selected features)",
+      "kind": "XGBoost",
+      "groups": [],
+      "validation": {
+        "mape": 19.34,
+        "median_ape": 13.15,
+        "log_rmse": 0.2465,
+        "per_crop_mape": {
+          "chilli": 21.71,
+          "cotton": 29.07,
+          "groundnut": 20.71,
+          "maize": 21.64,
+          "paddy": 8.9
+        },
+        "rows": 539
+      },
+      "test": {
+        "mape": 21.16,
+        "median_ape": 18.35,
+        "log_rmse": 0.3031,
+        "per_crop_mape": {
+          "chilli": 25.83,
+          "cotton": 24.19,
+          "groundnut": 25.59,
+          "maize": 21.85,
+          "paddy": 12.33
+        },
+        "rows": 283
+      }
+    }
+  ],
+  "feature_selection_trace": {
+    "Ridge": [
+      {
+        "groups": [
+          "baseline only"
+        ],
+        "cv_mape": 19.33
+      },
+      {
+        "groups": [
+          "kharif_heat"
+        ],
+        "cv_mape": 18.77
+      }
+    ],
+    "Random Forest": [
+      {
+        "groups": [
+          "baseline only"
+        ],
+        "cv_mape": 19.33
+      },
+      {
+        "groups": [
+          "kharif_heat"
+        ],
+        "cv_mape": 18.77
+      },
+      {
+        "groups": [
+          "kharif_heat",
+          "history"
+        ],
+        "cv_mape": 18.42
+      }
+    ],
+    "XGBoost": [
+      {
+        "groups": [
+          "baseline only"
+        ],
+        "cv_mape": 19.33
+      }
+    ]
+  },
+  "split": {
+    "train_years": [
+      2000,
+      2008
+    ],
+    "validation_years": [
+      2009,
+      2015
+    ],
+    "test_years": [
+      2016,
+      2019
+    ]
+  },
+  "validation_method": "Expanding-window one-year-ahead rolling-origin CV; each year predicted from earlier years only",
+  "rows": [
+    688,
+    539,
+    283
+  ],
+  "quality_outliers_removed": 51,
+  "sources": {
+    "apy_sha256": "bfc850d84a9054c8331192f8b223072ee14f487c80ae0cfa0c6d4d78bb6a7b8b",
+    "weather_sha256": "c236518e5fd41f4217c132d13d85d1e1bb8c8d828d7d07f63e0947e924dfa926"
+  },
+  "district_factors": {
+    "ADILABAD|chilli|Kharif": {
+      "factor": 0.5542,
+      "raw_factor": 0.4204,
+      "clipped": false,
+      "anomaly_sd": 0.4225,
+      "years": [
+        2006,
+        2015
+      ]
+    },
+    "ADILABAD|chilli|Rabi": {
+      "factor": 1.14,
+      "raw_factor": 1.182,
+      "clipped": false,
+      "anomaly_sd": 0.1867,
+      "years": [
+        2009,
+        2019
+      ]
+    },
+    "ADILABAD|cotton|Kharif": {
+      "factor": 1.0516,
+      "raw_factor": 1.067,
+      "clipped": false,
+      "anomaly_sd": 0.2796,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "ADILABAD|groundnut|Kharif": {
+      "factor": 0.7019,
+      "raw_factor": 0.6124,
+      "clipped": false,
+      "anomaly_sd": 0.1857,
+      "years": [
+        2001,
+        2013
+      ]
+    },
+    "ADILABAD|groundnut|Rabi": {
+      "factor": 1.0298,
+      "raw_factor": 1.0387,
+      "clipped": false,
+      "anomaly_sd": 0.1497,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "ADILABAD|maize|Kharif": {
+      "factor": 0.8652,
+      "raw_factor": 0.8248,
+      "clipped": false,
+      "anomaly_sd": 0.2495,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "ADILABAD|maize|Rabi": {
+      "factor": 1.1625,
+      "raw_factor": 1.2112,
+      "clipped": false,
+      "anomaly_sd": 0.2896,
+      "years": [
+        2009,
+        2019
+      ]
+    },
+    "ADILABAD|paddy|Kharif": {
+      "factor": 0.8643,
+      "raw_factor": 0.8236,
+      "clipped": false,
+      "anomaly_sd": 0.1869,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "ADILABAD|paddy|Rabi": {
+      "factor": 0.9872,
+      "raw_factor": 0.9834,
+      "clipped": false,
+      "anomaly_sd": 0.1207,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "BHADRADRI|chilli|Kharif": {
+      "factor": 1.028,
+      "raw_factor": 1.049,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "BHADRADRI|chilli|Rabi": {
+      "factor": 1.2655,
+      "raw_factor": 1.4646,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "BHADRADRI|cotton|Kharif": {
+      "factor": 1.1426,
+      "raw_factor": 1.2496,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "BHADRADRI|groundnut|Kharif": {
+      "factor": 1.0166,
+      "raw_factor": 1.0291,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "BHADRADRI|groundnut|Rabi": {
+      "factor": 1.0694,
+      "raw_factor": 1.1214,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "BHADRADRI|maize|Kharif": {
+      "factor": 0.944,
+      "raw_factor": 0.902,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "BHADRADRI|maize|Rabi": {
+      "factor": 1.3758,
+      "raw_factor": 1.6577,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "BHADRADRI|paddy|Kharif": {
+      "factor": 0.983,
+      "raw_factor": 0.9703,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "BHADRADRI|paddy|Rabi": {
+      "factor": 1.0556,
+      "raw_factor": 1.0973,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "HANUMAKONDA|chilli|Kharif": {
+      "factor": 0.9303,
+      "raw_factor": 0.8781,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "HANUMAKONDA|chilli|Rabi": {
+      "factor": 1.1027,
+      "raw_factor": 1.2568,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "HANUMAKONDA|cotton|Kharif": {
+      "factor": 0.9913,
+      "raw_factor": 0.9847,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "HANUMAKONDA|groundnut|Kharif": {
+      "factor": 1.1424,
+      "raw_factor": 1.2492,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "HANUMAKONDA|groundnut|Rabi": {
+      "factor": 1.0052,
+      "raw_factor": 1.0091,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "HANUMAKONDA|maize|Kharif": {
+      "factor": 1.061,
+      "raw_factor": 1.1067,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "HANUMAKONDA|maize|Rabi": {
+      "factor": 1.3562,
+      "raw_factor": 1.6234,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "HANUMAKONDA|paddy|Kharif": {
+      "factor": 0.9551,
+      "raw_factor": 0.9214,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "HANUMAKONDA|paddy|Rabi": {
+      "factor": 1.0501,
+      "raw_factor": 1.0877,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "HYDERABAD|chilli|Kharif": {
+      "factor": 0.9857,
+      "raw_factor": 0.9429,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        1998,
+        1998
+      ]
+    },
+    "HYDERABAD|paddy|Kharif": {
+      "factor": 0.8849,
+      "raw_factor": 0.7986,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        1997,
+        2000
+      ]
+    },
+    "HYDERABAD|paddy|Rabi": {
+      "factor": 0.8656,
+      "raw_factor": 0.7313,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        1997,
+        1999
+      ]
+    },
+    "JAGITIAL|chilli|Kharif": {
+      "factor": 0.7223,
+      "raw_factor": 0.514,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "JAGITIAL|cotton|Kharif": {
+      "factor": 1.0544,
+      "raw_factor": 1.0953,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "JAGITIAL|groundnut|Rabi": {
+      "factor": 0.8372,
+      "raw_factor": 0.7151,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "JAGITIAL|maize|Kharif": {
+      "factor": 1.1171,
+      "raw_factor": 1.205,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "JAGITIAL|maize|Rabi": {
+      "factor": 1.1364,
+      "raw_factor": 1.2387,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "JAGITIAL|paddy|Kharif": {
+      "factor": 1.0484,
+      "raw_factor": 1.0847,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "JAGITIAL|paddy|Rabi": {
+      "factor": 1.0374,
+      "raw_factor": 1.0655,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "JANGOAN|chilli|Kharif": {
+      "factor": 1.1324,
+      "raw_factor": 1.2316,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "JANGOAN|chilli|Rabi": {
+      "factor": 1.133,
+      "raw_factor": 1.2659,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "JANGOAN|cotton|Kharif": {
+      "factor": 1.044,
+      "raw_factor": 1.077,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "JANGOAN|groundnut|Kharif": {
+      "factor": 1.1434,
+      "raw_factor": 1.2509,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "JANGOAN|groundnut|Rabi": {
+      "factor": 0.8056,
+      "raw_factor": 0.6597,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "JANGOAN|maize|Kharif": {
+      "factor": 1.0887,
+      "raw_factor": 1.1553,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "JANGOAN|maize|Rabi": {
+      "factor": 1.214,
+      "raw_factor": 1.3745,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "JANGOAN|paddy|Kharif": {
+      "factor": 0.9289,
+      "raw_factor": 0.8756,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "JANGOAN|paddy|Rabi": {
+      "factor": 0.9822,
+      "raw_factor": 0.9689,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "JAYASHANKAR|chilli|Kharif": {
+      "factor": 0.9296,
+      "raw_factor": 0.8768,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "JAYASHANKAR|chilli|Rabi": {
+      "factor": 1.2065,
+      "raw_factor": 1.3614,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "JAYASHANKAR|cotton|Kharif": {
+      "factor": 1.0895,
+      "raw_factor": 1.1567,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "JAYASHANKAR|groundnut|Kharif": {
+      "factor": 1.1385,
+      "raw_factor": 1.2424,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "JAYASHANKAR|groundnut|Rabi": {
+      "factor": 0.9537,
+      "raw_factor": 0.919,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "JAYASHANKAR|maize|Kharif": {
+      "factor": 1.1796,
+      "raw_factor": 1.3142,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "JAYASHANKAR|maize|Rabi": {
+      "factor": 1.4075,
+      "raw_factor": 1.7132,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "JAYASHANKAR|paddy|Kharif": {
+      "factor": 0.9483,
+      "raw_factor": 0.9095,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "JAYASHANKAR|paddy|Rabi": {
+      "factor": 1.0052,
+      "raw_factor": 1.0092,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "JOGULAMBA|chilli|Kharif": {
+      "factor": 0.809,
+      "raw_factor": 0.6657,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "JOGULAMBA|chilli|Rabi": {
+      "factor": 1.104,
+      "raw_factor": 1.416,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2016
+      ]
+    },
+    "JOGULAMBA|cotton|Kharif": {
+      "factor": 0.913,
+      "raw_factor": 0.8478,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "JOGULAMBA|groundnut|Kharif": {
+      "factor": 0.9468,
+      "raw_factor": 0.907,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "JOGULAMBA|groundnut|Rabi": {
+      "factor": 1.0968,
+      "raw_factor": 1.1695,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "JOGULAMBA|maize|Kharif": {
+      "factor": 0.9698,
+      "raw_factor": 0.9395,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2017,
+        2019
+      ]
+    },
+    "JOGULAMBA|maize|Rabi": {
+      "factor": 1.0401,
+      "raw_factor": 1.0702,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "JOGULAMBA|paddy|Kharif": {
+      "factor": 0.8595,
+      "raw_factor": 0.7541,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "JOGULAMBA|paddy|Rabi": {
+      "factor": 0.8865,
+      "raw_factor": 0.8013,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "KAMAREDDY|chilli|Kharif": {
+      "factor": 0.9645,
+      "raw_factor": 0.9379,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "KAMAREDDY|chilli|Rabi": {
+      "factor": 1.1645,
+      "raw_factor": 1.2879,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "KAMAREDDY|cotton|Kharif": {
+      "factor": 1.0807,
+      "raw_factor": 1.1413,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "KAMAREDDY|groundnut|Rabi": {
+      "factor": 1.0056,
+      "raw_factor": 1.0097,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "KAMAREDDY|maize|Kharif": {
+      "factor": 1.1753,
+      "raw_factor": 1.3068,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "KAMAREDDY|maize|Rabi": {
+      "factor": 1.111,
+      "raw_factor": 1.1942,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "KAMAREDDY|paddy|Kharif": {
+      "factor": 1.0708,
+      "raw_factor": 1.1239,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "KAMAREDDY|paddy|Rabi": {
+      "factor": 1.0677,
+      "raw_factor": 1.1186,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "KARIMNAGAR|chilli|Kharif": {
+      "factor": 0.7784,
+      "raw_factor": 0.7119,
+      "clipped": false,
+      "anomaly_sd": 0.289,
+      "years": [
+        2009,
+        2018
+      ]
+    },
+    "KARIMNAGAR|chilli|Rabi": {
+      "factor": 1.1237,
+      "raw_factor": 1.1608,
+      "clipped": false,
+      "anomaly_sd": 0.1685,
+      "years": [
+        2001,
+        2015
+      ]
+    },
+    "KARIMNAGAR|cotton|Kharif": {
+      "factor": 1.0765,
+      "raw_factor": 1.0994,
+      "clipped": false,
+      "anomaly_sd": 0.3277,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "KARIMNAGAR|groundnut|Kharif": {
+      "factor": 0.7531,
+      "raw_factor": 0.6791,
+      "clipped": false,
+      "anomaly_sd": 0.3369,
+      "years": [
+        2004,
+        2016
+      ]
+    },
+    "KARIMNAGAR|groundnut|Rabi": {
+      "factor": 0.9459,
+      "raw_factor": 0.9297,
+      "clipped": false,
+      "anomaly_sd": 0.2455,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "KARIMNAGAR|maize|Kharif": {
+      "factor": 1.1381,
+      "raw_factor": 1.1796,
+      "clipped": false,
+      "anomaly_sd": 0.2417,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "KARIMNAGAR|maize|Rabi": {
+      "factor": 1.3896,
+      "raw_factor": 1.5065,
+      "clipped": false,
+      "anomaly_sd": 0.1578,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "KARIMNAGAR|paddy|Kharif": {
+      "factor": 1.0323,
+      "raw_factor": 1.042,
+      "clipped": false,
+      "anomaly_sd": 0.115,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "KARIMNAGAR|paddy|Rabi": {
+      "factor": 1.1008,
+      "raw_factor": 1.131,
+      "clipped": false,
+      "anomaly_sd": 0.0893,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "KHAMMAM|chilli|Kharif": {
+      "factor": 1.1473,
+      "raw_factor": 1.1915,
+      "clipped": false,
+      "anomaly_sd": 0.2344,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "KHAMMAM|chilli|Rabi": {
+      "factor": 1.2264,
+      "raw_factor": 1.2944,
+      "clipped": false,
+      "anomaly_sd": 0.2753,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "KHAMMAM|cotton|Kharif": {
+      "factor": 1.185,
+      "raw_factor": 1.2405,
+      "clipped": false,
+      "anomaly_sd": 0.2696,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "KHAMMAM|groundnut|Kharif": {
+      "factor": 0.9757,
+      "raw_factor": 0.9684,
+      "clipped": false,
+      "anomaly_sd": 0.1784,
+      "years": [
+        2009,
+        2019
+      ]
+    },
+    "KHAMMAM|groundnut|Rabi": {
+      "factor": 1.0089,
+      "raw_factor": 1.0116,
+      "clipped": false,
+      "anomaly_sd": 0.1779,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "KHAMMAM|maize|Kharif": {
+      "factor": 1.0846,
+      "raw_factor": 1.11,
+      "clipped": false,
+      "anomaly_sd": 0.2326,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "KHAMMAM|maize|Rabi": {
+      "factor": 1.4822,
+      "raw_factor": 1.6269,
+      "clipped": false,
+      "anomaly_sd": 0.1599,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "KHAMMAM|paddy|Kharif": {
+      "factor": 0.9582,
+      "raw_factor": 0.9457,
+      "clipped": false,
+      "anomaly_sd": 0.1535,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "KHAMMAM|paddy|Rabi": {
+      "factor": 1.0199,
+      "raw_factor": 1.0259,
+      "clipped": false,
+      "anomaly_sd": 0.1447,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "KOMARAM BHEEM ASIFABAD|chilli|Kharif": {
+      "factor": 0.9738,
+      "raw_factor": 0.9541,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "KOMARAM BHEEM ASIFABAD|chilli|Rabi": {
+      "factor": 1.0937,
+      "raw_factor": 1.2341,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2018,
+        2019
+      ]
+    },
+    "KOMARAM BHEEM ASIFABAD|cotton|Kharif": {
+      "factor": 1.0002,
+      "raw_factor": 1.0004,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "KOMARAM BHEEM ASIFABAD|groundnut|Kharif": {
+      "factor": 1.0284,
+      "raw_factor": 1.071,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2018,
+        2019
+      ]
+    },
+    "KOMARAM BHEEM ASIFABAD|groundnut|Rabi": {
+      "factor": 0.9996,
+      "raw_factor": 0.9989,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "KOMARAM BHEEM ASIFABAD|maize|Kharif": {
+      "factor": 0.9183,
+      "raw_factor": 0.8569,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "KOMARAM BHEEM ASIFABAD|maize|Rabi": {
+      "factor": 1.3174,
+      "raw_factor": 1.5554,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "KOMARAM BHEEM ASIFABAD|paddy|Kharif": {
+      "factor": 0.8112,
+      "raw_factor": 0.6696,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "KOMARAM BHEEM ASIFABAD|paddy|Rabi": {
+      "factor": 0.8652,
+      "raw_factor": 0.7641,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "MAHABUBABAD|chilli|Kharif": {
+      "factor": 0.958,
+      "raw_factor": 0.9265,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "MAHABUBABAD|chilli|Rabi": {
+      "factor": 0.9184,
+      "raw_factor": 0.8573,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "MAHABUBABAD|cotton|Kharif": {
+      "factor": 1.0019,
+      "raw_factor": 1.0032,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "MAHABUBABAD|groundnut|Kharif": {
+      "factor": 1.1438,
+      "raw_factor": 1.2517,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "MAHABUBABAD|groundnut|Rabi": {
+      "factor": 0.8166,
+      "raw_factor": 0.679,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "MAHABUBABAD|maize|Kharif": {
+      "factor": 1.0296,
+      "raw_factor": 1.0518,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "MAHABUBABAD|maize|Rabi": {
+      "factor": 1.292,
+      "raw_factor": 1.511,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "MAHABUBABAD|paddy|Kharif": {
+      "factor": 0.9288,
+      "raw_factor": 0.8754,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "MAHABUBABAD|paddy|Rabi": {
+      "factor": 0.9777,
+      "raw_factor": 0.961,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "MAHBUBNAGAR|chilli|Kharif": {
+      "factor": 0.9298,
+      "raw_factor": 0.9088,
+      "clipped": false,
+      "anomaly_sd": 0.3253,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "MAHBUBNAGAR|chilli|Rabi": {
+      "factor": 1.121,
+      "raw_factor": 1.1573,
+      "clipped": false,
+      "anomaly_sd": 0.2,
+      "years": [
+        2008,
+        2019
+      ]
+    },
+    "MAHBUBNAGAR|cotton|Kharif": {
+      "factor": 0.8322,
+      "raw_factor": 0.7819,
+      "clipped": false,
+      "anomaly_sd": 0.3437,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "MAHBUBNAGAR|groundnut|Kharif": {
+      "factor": 0.7731,
+      "raw_factor": 0.705,
+      "clipped": false,
+      "anomaly_sd": 0.3084,
+      "years": [
+        2007,
+        2016
+      ]
+    },
+    "MAHBUBNAGAR|groundnut|Rabi": {
+      "factor": 1.0145,
+      "raw_factor": 1.0189,
+      "clipped": false,
+      "anomaly_sd": 0.1983,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "MAHBUBNAGAR|maize|Kharif": {
+      "factor": 0.5926,
+      "raw_factor": 0.4704,
+      "clipped": false,
+      "anomaly_sd": 0.514,
+      "years": [
+        2009,
+        2019
+      ]
+    },
+    "MAHBUBNAGAR|maize|Rabi": {
+      "factor": 1.3295,
+      "raw_factor": 1.4283,
+      "clipped": false,
+      "anomaly_sd": 0.152,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "MAHBUBNAGAR|paddy|Kharif": {
+      "factor": 0.8363,
+      "raw_factor": 0.7871,
+      "clipped": false,
+      "anomaly_sd": 0.166,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "MAHBUBNAGAR|paddy|Rabi": {
+      "factor": 0.866,
+      "raw_factor": 0.8257,
+      "clipped": false,
+      "anomaly_sd": 0.131,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "MANCHERIAL|chilli|Kharif": {
+      "factor": 0.8899,
+      "raw_factor": 0.8073,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "MANCHERIAL|chilli|Rabi": {
+      "factor": 1.0217,
+      "raw_factor": 1.0867,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2019,
+        2019
+      ]
+    },
+    "MANCHERIAL|cotton|Kharif": {
+      "factor": 1.1122,
+      "raw_factor": 1.1963,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "MANCHERIAL|groundnut|Kharif": {
+      "factor": 0.9805,
+      "raw_factor": 0.9513,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2017
+      ]
+    },
+    "MANCHERIAL|groundnut|Rabi": {
+      "factor": 1.0053,
+      "raw_factor": 1.0093,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "MANCHERIAL|maize|Kharif": {
+      "factor": 0.9331,
+      "raw_factor": 0.8829,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "MANCHERIAL|maize|Rabi": {
+      "factor": 1.2258,
+      "raw_factor": 1.3952,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "MANCHERIAL|paddy|Kharif": {
+      "factor": 0.8738,
+      "raw_factor": 0.7791,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "MANCHERIAL|paddy|Rabi": {
+      "factor": 1.0567,
+      "raw_factor": 1.0991,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "MEDAK|chilli|Kharif": {
+      "factor": 0.5,
+      "raw_factor": 0.2637,
+      "clipped": true,
+      "anomaly_sd": 0.3902,
+      "years": [
+        2006,
+        2015
+      ]
+    },
+    "MEDAK|chilli|Rabi": {
+      "factor": 1.1407,
+      "raw_factor": 1.1829,
+      "clipped": false,
+      "anomaly_sd": 0.2294,
+      "years": [
+        2006,
+        2018
+      ]
+    },
+    "MEDAK|cotton|Kharif": {
+      "factor": 1.0651,
+      "raw_factor": 1.0847,
+      "clipped": false,
+      "anomaly_sd": 0.3298,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "MEDAK|groundnut|Kharif": {
+      "factor": 0.6611,
+      "raw_factor": 0.5594,
+      "clipped": false,
+      "anomaly_sd": 0.4731,
+      "years": [
+        2008,
+        2019
+      ]
+    },
+    "MEDAK|groundnut|Rabi": {
+      "factor": 0.8432,
+      "raw_factor": 0.7961,
+      "clipped": false,
+      "anomaly_sd": 0.3558,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "MEDAK|maize|Kharif": {
+      "factor": 0.8165,
+      "raw_factor": 0.7615,
+      "clipped": false,
+      "anomaly_sd": 0.4227,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "MEDAK|maize|Rabi": {
+      "factor": 1.0578,
+      "raw_factor": 1.0751,
+      "clipped": false,
+      "anomaly_sd": 0.2546,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "MEDAK|paddy|Kharif": {
+      "factor": 1.0169,
+      "raw_factor": 1.0219,
+      "clipped": false,
+      "anomaly_sd": 0.145,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "MEDAK|paddy|Rabi": {
+      "factor": 1.021,
+      "raw_factor": 1.0272,
+      "clipped": false,
+      "anomaly_sd": 0.187,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "MEDCHAL MALKAJGIRI|chilli|Kharif": {
+      "factor": 0.986,
+      "raw_factor": 0.944,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2016
+      ]
+    },
+    "MEDCHAL MALKAJGIRI|chilli|Rabi": {
+      "factor": 1.019,
+      "raw_factor": 1.0761,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2019,
+        2019
+      ]
+    },
+    "MEDCHAL MALKAJGIRI|cotton|Kharif": {
+      "factor": 0.9498,
+      "raw_factor": 0.9121,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "MEDCHAL MALKAJGIRI|maize|Kharif": {
+      "factor": 0.8515,
+      "raw_factor": 0.7401,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "MEDCHAL MALKAJGIRI|maize|Rabi": {
+      "factor": 1.3161,
+      "raw_factor": 1.5531,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "MEDCHAL MALKAJGIRI|paddy|Kharif": {
+      "factor": 1.0044,
+      "raw_factor": 1.0077,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "MEDCHAL MALKAJGIRI|paddy|Rabi": {
+      "factor": 1.0308,
+      "raw_factor": 1.0538,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "MULUGU|chilli|Kharif": {
+      "factor": 0.9721,
+      "raw_factor": 0.9303,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2018,
+        2019
+      ]
+    },
+    "MULUGU|chilli|Rabi": {
+      "factor": 1.1604,
+      "raw_factor": 1.4011,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2018,
+        2019
+      ]
+    },
+    "MULUGU|cotton|Kharif": {
+      "factor": 1.0373,
+      "raw_factor": 1.1493,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2019,
+        2019
+      ]
+    },
+    "MULUGU|groundnut|Kharif": {
+      "factor": 1.0306,
+      "raw_factor": 1.0766,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2018,
+        2019
+      ]
+    },
+    "MULUGU|groundnut|Rabi": {
+      "factor": 0.9233,
+      "raw_factor": 0.8082,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2018,
+        2019
+      ]
+    },
+    "MULUGU|maize|Kharif": {
+      "factor": 1.1611,
+      "raw_factor": 1.4027,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2018,
+        2019
+      ]
+    },
+    "MULUGU|maize|Rabi": {
+      "factor": 1.339,
+      "raw_factor": 1.8474,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2018,
+        2019
+      ]
+    },
+    "MULUGU|paddy|Kharif": {
+      "factor": 0.9963,
+      "raw_factor": 0.9908,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2018,
+        2019
+      ]
+    },
+    "MULUGU|paddy|Rabi": {
+      "factor": 0.9996,
+      "raw_factor": 0.9991,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2018,
+        2019
+      ]
+    },
+    "NAGARKURNOOL|chilli|Kharif": {
+      "factor": 0.8807,
+      "raw_factor": 0.7911,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "NAGARKURNOOL|chilli|Rabi": {
+      "factor": 1.1643,
+      "raw_factor": 1.2875,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "NAGARKURNOOL|cotton|Kharif": {
+      "factor": 0.8192,
+      "raw_factor": 0.6836,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "NAGARKURNOOL|groundnut|Kharif": {
+      "factor": 0.8803,
+      "raw_factor": 0.7905,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "NAGARKURNOOL|groundnut|Rabi": {
+      "factor": 1.0124,
+      "raw_factor": 1.0217,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "NAGARKURNOOL|maize|Kharif": {
+      "factor": 0.6235,
+      "raw_factor": 0.3412,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "NAGARKURNOOL|maize|Rabi": {
+      "factor": 1.3173,
+      "raw_factor": 1.5553,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "NAGARKURNOOL|paddy|Kharif": {
+      "factor": 0.8638,
+      "raw_factor": 0.7617,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "NAGARKURNOOL|paddy|Rabi": {
+      "factor": 0.9066,
+      "raw_factor": 0.8365,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "NALGONDA|chilli|Kharif": {
+      "factor": 0.7792,
+      "raw_factor": 0.713,
+      "clipped": false,
+      "anomaly_sd": 0.2139,
+      "years": [
+        2009,
+        2018
+      ]
+    },
+    "NALGONDA|chilli|Rabi": {
+      "factor": 1.1439,
+      "raw_factor": 1.1871,
+      "clipped": false,
+      "anomaly_sd": 0.1826,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "NALGONDA|cotton|Kharif": {
+      "factor": 0.8538,
+      "raw_factor": 0.8099,
+      "clipped": false,
+      "anomaly_sd": 0.2916,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "NALGONDA|groundnut|Kharif": {
+      "factor": 0.6588,
+      "raw_factor": 0.5565,
+      "clipped": false,
+      "anomaly_sd": 0.2386,
+      "years": [
+        2008,
+        2017
+      ]
+    },
+    "NALGONDA|groundnut|Rabi": {
+      "factor": 0.8122,
+      "raw_factor": 0.7558,
+      "clipped": false,
+      "anomaly_sd": 0.2039,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "NALGONDA|maize|Kharif": {
+      "factor": 0.6669,
+      "raw_factor": 0.5669,
+      "clipped": false,
+      "anomaly_sd": 0.3852,
+      "years": [
+        2008,
+        2019
+      ]
+    },
+    "NALGONDA|maize|Rabi": {
+      "factor": 1.3226,
+      "raw_factor": 1.4194,
+      "clipped": false,
+      "anomaly_sd": 0.1791,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "NALGONDA|paddy|Kharif": {
+      "factor": 0.9548,
+      "raw_factor": 0.9412,
+      "clipped": false,
+      "anomaly_sd": 0.0998,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "NALGONDA|paddy|Rabi": {
+      "factor": 0.9908,
+      "raw_factor": 0.988,
+      "clipped": false,
+      "anomaly_sd": 0.0917,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "NARAYANAPET|chilli|Kharif": {
+      "factor": 0.9903,
+      "raw_factor": 0.9757,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2018,
+        2019
+      ]
+    },
+    "NARAYANAPET|cotton|Kharif": {
+      "factor": 1.0022,
+      "raw_factor": 1.009,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2019,
+        2019
+      ]
+    },
+    "NARAYANAPET|groundnut|Kharif": {
+      "factor": 1.032,
+      "raw_factor": 1.08,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2018,
+        2019
+      ]
+    },
+    "NARAYANAPET|groundnut|Rabi": {
+      "factor": 0.9557,
+      "raw_factor": 0.8891,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2018,
+        2019
+      ]
+    },
+    "NARAYANAPET|maize|Kharif": {
+      "factor": 0.9638,
+      "raw_factor": 0.8553,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2019,
+        2019
+      ]
+    },
+    "NARAYANAPET|maize|Rabi": {
+      "factor": 1.0562,
+      "raw_factor": 1.2247,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2019,
+        2019
+      ]
+    },
+    "NARAYANAPET|paddy|Kharif": {
+      "factor": 0.9127,
+      "raw_factor": 0.7819,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2018,
+        2019
+      ]
+    },
+    "NARAYANAPET|paddy|Rabi": {
+      "factor": 0.9324,
+      "raw_factor": 0.831,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2018,
+        2019
+      ]
+    },
+    "NIRMAL|chilli|Kharif": {
+      "factor": 0.8362,
+      "raw_factor": 0.7133,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "NIRMAL|chilli|Rabi": {
+      "factor": 1.0787,
+      "raw_factor": 1.1967,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2017,
+        2019
+      ]
+    },
+    "NIRMAL|cotton|Kharif": {
+      "factor": 1.0686,
+      "raw_factor": 1.1201,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "NIRMAL|groundnut|Rabi": {
+      "factor": 1.0044,
+      "raw_factor": 1.0078,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "NIRMAL|maize|Kharif": {
+      "factor": 1.1673,
+      "raw_factor": 1.2927,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "NIRMAL|maize|Rabi": {
+      "factor": 1.5,
+      "raw_factor": 1.9375,
+      "clipped": true,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "NIRMAL|paddy|Kharif": {
+      "factor": 0.9337,
+      "raw_factor": 0.8839,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "NIRMAL|paddy|Rabi": {
+      "factor": 1.0078,
+      "raw_factor": 1.0137,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "NIZAMABAD|chilli|Kharif": {
+      "factor": 0.9353,
+      "raw_factor": 0.9159,
+      "clipped": false,
+      "anomaly_sd": 0.226,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "NIZAMABAD|chilli|Rabi": {
+      "factor": 1.1437,
+      "raw_factor": 1.1868,
+      "clipped": false,
+      "anomaly_sd": 0.1794,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "NIZAMABAD|cotton|Kharif": {
+      "factor": 1.0012,
+      "raw_factor": 1.0016,
+      "clipped": false,
+      "anomaly_sd": 0.5657,
+      "years": [
+        2009,
+        2018
+      ]
+    },
+    "NIZAMABAD|groundnut|Kharif": {
+      "factor": 0.786,
+      "raw_factor": 0.7218,
+      "clipped": false,
+      "anomaly_sd": 0.4007,
+      "years": [
+        2003,
+        2017
+      ]
+    },
+    "NIZAMABAD|groundnut|Rabi": {
+      "factor": 1.1796,
+      "raw_factor": 1.2334,
+      "clipped": false,
+      "anomaly_sd": 0.2783,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "NIZAMABAD|maize|Kharif": {
+      "factor": 1.2527,
+      "raw_factor": 1.3285,
+      "clipped": false,
+      "anomaly_sd": 0.1875,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "NIZAMABAD|maize|Rabi": {
+      "factor": 1.2323,
+      "raw_factor": 1.302,
+      "clipped": false,
+      "anomaly_sd": 0.3281,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "NIZAMABAD|paddy|Kharif": {
+      "factor": 1.1109,
+      "raw_factor": 1.1441,
+      "clipped": false,
+      "anomaly_sd": 0.1984,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "NIZAMABAD|paddy|Rabi": {
+      "factor": 1.1177,
+      "raw_factor": 1.153,
+      "clipped": false,
+      "anomaly_sd": 0.1185,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "PEDDAPALLI|chilli|Kharif": {
+      "factor": 0.9464,
+      "raw_factor": 0.9062,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "PEDDAPALLI|chilli|Rabi": {
+      "factor": 1.1068,
+      "raw_factor": 1.427,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2016
+      ]
+    },
+    "PEDDAPALLI|cotton|Kharif": {
+      "factor": 1.1278,
+      "raw_factor": 1.2237,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "PEDDAPALLI|groundnut|Kharif": {
+      "factor": 0.9592,
+      "raw_factor": 0.8367,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2019,
+        2019
+      ]
+    },
+    "PEDDAPALLI|groundnut|Rabi": {
+      "factor": 1.0053,
+      "raw_factor": 1.0092,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "PEDDAPALLI|maize|Kharif": {
+      "factor": 1.2681,
+      "raw_factor": 1.4691,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "PEDDAPALLI|maize|Rabi": {
+      "factor": 1.5,
+      "raw_factor": 1.9111,
+      "clipped": true,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "PEDDAPALLI|paddy|Kharif": {
+      "factor": 1.0228,
+      "raw_factor": 1.0399,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "PEDDAPALLI|paddy|Rabi": {
+      "factor": 1.1032,
+      "raw_factor": 1.1806,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "RAJANNA|chilli|Kharif": {
+      "factor": 0.9457,
+      "raw_factor": 0.9049,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "RAJANNA|cotton|Kharif": {
+      "factor": 1.1879,
+      "raw_factor": 1.3288,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "RAJANNA|groundnut|Rabi": {
+      "factor": 1.003,
+      "raw_factor": 1.0053,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "RAJANNA|maize|Kharif": {
+      "factor": 1.0527,
+      "raw_factor": 1.0923,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "RAJANNA|maize|Rabi": {
+      "factor": 1.2607,
+      "raw_factor": 1.4563,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "RAJANNA|paddy|Kharif": {
+      "factor": 1.0384,
+      "raw_factor": 1.0671,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "RAJANNA|paddy|Rabi": {
+      "factor": 1.0296,
+      "raw_factor": 1.0518,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "RANGAREDDI|chilli|Kharif": {
+      "factor": 0.9363,
+      "raw_factor": 0.9171,
+      "clipped": false,
+      "anomaly_sd": 0.2533,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "RANGAREDDI|chilli|Rabi": {
+      "factor": 1.1398,
+      "raw_factor": 1.1817,
+      "clipped": false,
+      "anomaly_sd": 0.2227,
+      "years": [
+        2009,
+        2019
+      ]
+    },
+    "RANGAREDDI|cotton|Kharif": {
+      "factor": 0.8361,
+      "raw_factor": 0.787,
+      "clipped": false,
+      "anomaly_sd": 0.3337,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "RANGAREDDI|groundnut|Kharif": {
+      "factor": 0.7667,
+      "raw_factor": 0.6968,
+      "clipped": false,
+      "anomaly_sd": 0.4456,
+      "years": [
+        2002,
+        2014
+      ]
+    },
+    "RANGAREDDI|groundnut|Rabi": {
+      "factor": 1.045,
+      "raw_factor": 1.0585,
+      "clipped": false,
+      "anomaly_sd": 0.2666,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "RANGAREDDI|maize|Kharif": {
+      "factor": 0.8012,
+      "raw_factor": 0.7416,
+      "clipped": false,
+      "anomaly_sd": 0.3482,
+      "years": [
+        2009,
+        2019
+      ]
+    },
+    "RANGAREDDI|maize|Rabi": {
+      "factor": 1.0916,
+      "raw_factor": 1.1191,
+      "clipped": false,
+      "anomaly_sd": 0.1918,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "RANGAREDDI|paddy|Kharif": {
+      "factor": 0.8422,
+      "raw_factor": 0.7948,
+      "clipped": false,
+      "anomaly_sd": 0.1288,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "RANGAREDDI|paddy|Rabi": {
+      "factor": 0.839,
+      "raw_factor": 0.7907,
+      "clipped": false,
+      "anomaly_sd": 0.1231,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "SANGAREDDY|chilli|Kharif": {
+      "factor": 0.9761,
+      "raw_factor": 0.9582,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "SANGAREDDY|chilli|Rabi": {
+      "factor": 1.1442,
+      "raw_factor": 1.2883,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "SANGAREDDY|cotton|Kharif": {
+      "factor": 1.0277,
+      "raw_factor": 1.0484,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "SANGAREDDY|groundnut|Kharif": {
+      "factor": 1.0493,
+      "raw_factor": 1.0985,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "SANGAREDDY|groundnut|Rabi": {
+      "factor": 1.0033,
+      "raw_factor": 1.0058,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "SANGAREDDY|maize|Kharif": {
+      "factor": 0.8644,
+      "raw_factor": 0.7626,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "SANGAREDDY|maize|Rabi": {
+      "factor": 0.9076,
+      "raw_factor": 0.8382,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "SANGAREDDY|paddy|Kharif": {
+      "factor": 0.967,
+      "raw_factor": 0.9422,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "SANGAREDDY|paddy|Rabi": {
+      "factor": 1.0459,
+      "raw_factor": 1.0803,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "SIDDIPET|chilli|Kharif": {
+      "factor": 0.9783,
+      "raw_factor": 0.962,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "SIDDIPET|chilli|Rabi": {
+      "factor": 1.1451,
+      "raw_factor": 1.2902,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "SIDDIPET|cotton|Kharif": {
+      "factor": 0.9966,
+      "raw_factor": 0.994,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "SIDDIPET|groundnut|Kharif": {
+      "factor": 1.0179,
+      "raw_factor": 1.0312,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "SIDDIPET|groundnut|Rabi": {
+      "factor": 0.9278,
+      "raw_factor": 0.8737,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "SIDDIPET|maize|Kharif": {
+      "factor": 0.8186,
+      "raw_factor": 0.6826,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "SIDDIPET|maize|Rabi": {
+      "factor": 1.0969,
+      "raw_factor": 1.1696,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "SIDDIPET|paddy|Kharif": {
+      "factor": 0.978,
+      "raw_factor": 0.9614,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "SIDDIPET|paddy|Rabi": {
+      "factor": 0.9951,
+      "raw_factor": 0.9914,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "SURYAPET|chilli|Kharif": {
+      "factor": 0.9069,
+      "raw_factor": 0.8372,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "SURYAPET|chilli|Rabi": {
+      "factor": 1.1644,
+      "raw_factor": 1.2876,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "SURYAPET|cotton|Kharif": {
+      "factor": 1.0619,
+      "raw_factor": 1.1083,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "SURYAPET|groundnut|Kharif": {
+      "factor": 0.8817,
+      "raw_factor": 0.793,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "SURYAPET|groundnut|Rabi": {
+      "factor": 0.931,
+      "raw_factor": 0.8793,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "SURYAPET|maize|Kharif": {
+      "factor": 0.844,
+      "raw_factor": 0.727,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "SURYAPET|maize|Rabi": {
+      "factor": 1.3181,
+      "raw_factor": 1.5567,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "SURYAPET|paddy|Kharif": {
+      "factor": 0.9888,
+      "raw_factor": 0.9803,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "SURYAPET|paddy|Rabi": {
+      "factor": 1.0313,
+      "raw_factor": 1.0548,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "VIKARABAD|chilli|Kharif": {
+      "factor": 0.9762,
+      "raw_factor": 0.9584,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "VIKARABAD|chilli|Rabi": {
+      "factor": 1.1067,
+      "raw_factor": 1.4269,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2016
+      ]
+    },
+    "VIKARABAD|cotton|Kharif": {
+      "factor": 0.9239,
+      "raw_factor": 0.8669,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "VIKARABAD|groundnut|Kharif": {
+      "factor": 1.018,
+      "raw_factor": 1.0314,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "VIKARABAD|groundnut|Rabi": {
+      "factor": 0.9915,
+      "raw_factor": 0.9852,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "VIKARABAD|maize|Kharif": {
+      "factor": 0.8975,
+      "raw_factor": 0.8206,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "VIKARABAD|maize|Rabi": {
+      "factor": 1.3172,
+      "raw_factor": 1.5552,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "VIKARABAD|paddy|Kharif": {
+      "factor": 0.8891,
+      "raw_factor": 0.8059,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "VIKARABAD|paddy|Rabi": {
+      "factor": 0.9362,
+      "raw_factor": 0.8884,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "WANAPARTHY|chilli|Kharif": {
+      "factor": 0.8685,
+      "raw_factor": 0.7698,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "WANAPARTHY|chilli|Rabi": {
+      "factor": 1.1604,
+      "raw_factor": 1.401,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2018
+      ]
+    },
+    "WANAPARTHY|cotton|Kharif": {
+      "factor": 0.9239,
+      "raw_factor": 0.8668,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "WANAPARTHY|groundnut|Kharif": {
+      "factor": 0.9558,
+      "raw_factor": 0.9226,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "WANAPARTHY|groundnut|Rabi": {
+      "factor": 1.1004,
+      "raw_factor": 1.1757,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "WANAPARTHY|maize|Kharif": {
+      "factor": 0.8948,
+      "raw_factor": 0.7896,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2017,
+        2019
+      ]
+    },
+    "WANAPARTHY|maize|Rabi": {
+      "factor": 1.3176,
+      "raw_factor": 1.5558,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "WANAPARTHY|paddy|Kharif": {
+      "factor": 0.8809,
+      "raw_factor": 0.7916,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "WANAPARTHY|paddy|Rabi": {
+      "factor": 0.9136,
+      "raw_factor": 0.8487,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "WARANGAL|chilli|Kharif": {
+      "factor": 0.9657,
+      "raw_factor": 0.9554,
+      "clipped": false,
+      "anomaly_sd": 0.2204,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "WARANGAL|chilli|Rabi": {
+      "factor": 0.996,
+      "raw_factor": 0.9947,
+      "clipped": false,
+      "anomaly_sd": 0.1836,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "WARANGAL|cotton|Kharif": {
+      "factor": 1.0961,
+      "raw_factor": 1.1249,
+      "clipped": false,
+      "anomaly_sd": 0.2202,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "WARANGAL|groundnut|Kharif": {
+      "factor": 1.1987,
+      "raw_factor": 1.2583,
+      "clipped": false,
+      "anomaly_sd": 0.2095,
+      "years": [
+        2007,
+        2019
+      ]
+    },
+    "WARANGAL|groundnut|Rabi": {
+      "factor": 1.1076,
+      "raw_factor": 1.1399,
+      "clipped": false,
+      "anomaly_sd": 0.1701,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "WARANGAL|maize|Kharif": {
+      "factor": 1.1243,
+      "raw_factor": 1.1615,
+      "clipped": false,
+      "anomaly_sd": 0.2477,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "WARANGAL|maize|Rabi": {
+      "factor": 1.5,
+      "raw_factor": 1.7361,
+      "clipped": true,
+      "anomaly_sd": 0.1518,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "WARANGAL|paddy|Kharif": {
+      "factor": 0.9485,
+      "raw_factor": 0.933,
+      "clipped": false,
+      "anomaly_sd": 0.1304,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "WARANGAL|paddy|Rabi": {
+      "factor": 1.0187,
+      "raw_factor": 1.0243,
+      "clipped": false,
+      "anomaly_sd": 0.1058,
+      "years": [
+        2010,
+        2019
+      ]
+    },
+    "YADADRI|chilli|Kharif": {
+      "factor": 0.9312,
+      "raw_factor": 0.8795,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "YADADRI|chilli|Rabi": {
+      "factor": 1.111,
+      "raw_factor": 1.2774,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "YADADRI|cotton|Kharif": {
+      "factor": 0.8976,
+      "raw_factor": 0.8209,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "YADADRI|groundnut|Kharif": {
+      "factor": 0.9984,
+      "raw_factor": 0.9973,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "YADADRI|groundnut|Rabi": {
+      "factor": 1.0055,
+      "raw_factor": 1.0096,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "YADADRI|maize|Kharif": {
+      "factor": 0.7248,
+      "raw_factor": 0.5184,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "YADADRI|maize|Rabi": {
+      "factor": 1.3094,
+      "raw_factor": 1.5414,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "YADADRI|paddy|Kharif": {
+      "factor": 0.9952,
+      "raw_factor": 0.9916,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    },
+    "YADADRI|paddy|Rabi": {
+      "factor": 1.0258,
+      "raw_factor": 1.0451,
+      "clipped": false,
+      "anomaly_sd": NaN,
+      "years": [
+        2016,
+        2019
+      ]
+    }
+  },
+  "climatology": {
+    "ADILABAD|Kharif": {
+      "rain_total_mean": 842.792,
+      "rain_early_mean": 545.092,
+      "rain_late_mean": 301.392,
+      "rainy_days_mean": 60.25,
+      "heavy_days_mean": 2.083,
+      "max_dry_spell_mean": 21.417,
+      "water_balance_mean": 225.053,
+      "tmean_mean": 27.317,
+      "tmax_mean": 30.992,
+      "hot_days_mean": 8.833,
+      "rain_total_std": 122.988,
+      "rain_early_std": 127.576,
+      "rain_late_std": 69.383,
+      "rainy_days_std": 11.647,
+      "heavy_days_std": 1.443,
+      "max_dry_spell_std": 7.633,
+      "water_balance_std": 137.815,
+      "tmean_std": 0.387,
+      "tmax_std": 0.477,
+      "hot_days_std": 5.271
+    },
+    "ADILABAD|Rabi": {
+      "rain_total_mean": 55.117,
+      "rain_early_mean": 21.233,
+      "rain_late_mean": 33.883,
+      "rainy_days_mean": 5.417,
+      "heavy_days_mean": 0.0,
+      "max_dry_spell_mean": 84.25,
+      "water_balance_mean": -651.932,
+      "tmean_mean": 24.783,
+      "tmax_mean": 31.026,
+      "hot_days_mean": 26.5,
+      "rain_total_std": 56.993,
+      "rain_early_std": 32.011,
+      "rain_late_std": 37.114,
+      "rainy_days_std": 5.9,
+      "heavy_days_std": 1.0,
+      "max_dry_spell_std": 28.945,
+      "water_balance_std": 94.031,
+      "tmean_std": 0.68,
+      "tmax_std": 0.939,
+      "hot_days_std": 8.252
+    },
+    "KARIMNAGAR|Kharif": {
+      "rain_total_mean": 825.817,
+      "rain_early_mean": 519.992,
+      "rain_late_mean": 309.35,
+      "rainy_days_mean": 60.833,
+      "heavy_days_mean": 1.5,
+      "max_dry_spell_mean": 17.583,
+      "water_balance_mean": 176.487,
+      "tmean_mean": 27.433,
+      "tmax_mean": 31.098,
+      "hot_days_mean": 6.583,
+      "rain_total_std": 172.134,
+      "rain_early_std": 146.622,
+      "rain_late_std": 66.024,
+      "rainy_days_std": 10.321,
+      "heavy_days_std": 1.446,
+      "max_dry_spell_std": 6.201,
+      "water_balance_std": 199.536,
+      "tmean_std": 0.421,
+      "tmax_std": 0.556,
+      "hot_days_std": 5.885
+    },
+    "KARIMNAGAR|Rabi": {
+      "rain_total_mean": 57.008,
+      "rain_early_mean": 21.733,
+      "rain_late_mean": 35.275,
+      "rainy_days_mean": 5.333,
+      "heavy_days_mean": 0.167,
+      "max_dry_spell_mean": 81.917,
+      "water_balance_mean": -653.936,
+      "tmean_mean": 25.018,
+      "tmax_mean": 30.909,
+      "hot_days_mean": 24.333,
+      "rain_total_std": 58.609,
+      "rain_early_std": 30.719,
+      "rain_late_std": 60.028,
+      "rainy_days_std": 4.053,
+      "heavy_days_std": 0.577,
+      "max_dry_spell_std": 28.688,
+      "water_balance_std": 79.937,
+      "tmean_std": 0.56,
+      "tmax_std": 0.567,
+      "hot_days_std": 6.499
+    },
+    "KHAMMAM|Kharif": {
+      "rain_total_mean": 898.942,
+      "rain_early_mean": 512.408,
+      "rain_late_mean": 391.058,
+      "rainy_days_mean": 66.333,
+      "heavy_days_mean": 1.667,
+      "max_dry_spell_mean": 13.5,
+      "water_balance_mean": 264.28,
+      "tmean_mean": 28.052,
+      "tmax_mean": 31.863,
+      "hot_days_mean": 6.583,
+      "rain_total_std": 246.24,
+      "rain_early_std": 149.502,
+      "rain_late_std": 160.246,
+      "rainy_days_std": 14.24,
+      "heavy_days_std": 1.155,
+      "max_dry_spell_std": 6.571,
+      "water_balance_std": 282.381,
+      "tmean_std": 0.497,
+      "tmax_std": 0.634,
+      "hot_days_std": 6.317
+    },
+    "KHAMMAM|Rabi": {
+      "rain_total_mean": 52.292,
+      "rain_early_mean": 29.142,
+      "rain_late_mean": 23.15,
+      "rainy_days_mean": 5.667,
+      "heavy_days_mean": 0.0,
+      "max_dry_spell_mean": 78.667,
+      "water_balance_mean": -603.237,
+      "tmean_mean": 25.426,
+      "tmax_mean": 31.198,
+      "hot_days_mean": 24.0,
+      "rain_total_std": 28.611,
+      "rain_early_std": 22.662,
+      "rain_late_std": 28.851,
+      "rainy_days_std": 3.114,
+      "heavy_days_std": 1.0,
+      "max_dry_spell_std": 34.783,
+      "water_balance_std": 50.148,
+      "tmean_std": 0.591,
+      "tmax_std": 0.56,
+      "hot_days_std": 7.084
+    },
+    "MAHBUBNAGAR|Kharif": {
+      "rain_total_mean": 660.492,
+      "rain_early_mean": 370.95,
+      "rain_late_mean": 291.7,
+      "rainy_days_mean": 60.75,
+      "heavy_days_mean": 0.583,
+      "max_dry_spell_mean": 14.667,
+      "water_balance_mean": 30.571,
+      "tmean_mean": 25.638,
+      "tmax_mean": 29.664,
+      "hot_days_mean": 1.667,
+      "rain_total_std": 156.786,
+      "rain_early_std": 86.93,
+      "rain_late_std": 99.107,
+      "rainy_days_std": 11.482,
+      "heavy_days_std": 0.996,
+      "max_dry_spell_std": 3.798,
+      "water_balance_std": 191.432,
+      "tmean_std": 0.421,
+      "tmax_std": 0.574,
+      "hot_days_std": 3.085
+    },
+    "MAHBUBNAGAR|Rabi": {
+      "rain_total_mean": 36.075,
+      "rain_early_mean": 16.067,
+      "rain_late_mean": 20.008,
+      "rainy_days_mean": 3.25,
+      "heavy_days_mean": 0.0,
+      "max_dry_spell_mean": 92.583,
+      "water_balance_mean": -717.083,
+      "tmean_mean": 24.568,
+      "tmax_mean": 30.828,
+      "hot_days_mean": 18.25,
+      "rain_total_std": 39.509,
+      "rain_early_std": 18.208,
+      "rain_late_std": 40.535,
+      "rainy_days_std": 3.388,
+      "heavy_days_std": 1.0,
+      "max_dry_spell_std": 30.679,
+      "water_balance_std": 62.224,
+      "tmean_std": 0.454,
+      "tmax_std": 0.344,
+      "hot_days_std": 5.659
+    },
+    "MEDAK|Kharif": {
+      "rain_total_mean": 717.933,
+      "rain_early_mean": 425.208,
+      "rain_late_mean": 295.183,
+      "rainy_days_mean": 61.25,
+      "heavy_days_mean": 1.083,
+      "max_dry_spell_mean": 14.167,
+      "water_balance_mean": 106.735,
+      "tmean_mean": 25.915,
+      "tmax_mean": 29.656,
+      "hot_days_mean": 2.083,
+      "rain_total_std": 144.768,
+      "rain_early_std": 87.435,
+      "rain_late_std": 81.107,
+      "rainy_days_std": 10.367,
+      "heavy_days_std": 1.084,
+      "max_dry_spell_std": 3.95,
+      "water_balance_std": 160.865,
+      "tmean_std": 0.323,
+      "tmax_std": 0.417,
+      "hot_days_std": 3.872
+    },
+    "MEDAK|Rabi": {
+      "rain_total_mean": 44.725,
+      "rain_early_mean": 19.433,
+      "rain_late_mean": 25.292,
+      "rainy_days_mean": 4.917,
+      "heavy_days_mean": 0.083,
+      "max_dry_spell_mean": 97.917,
+      "water_balance_mean": -665.999,
+      "tmean_mean": 24.275,
+      "tmax_mean": 30.17,
+      "hot_days_mean": 15.333,
+      "rain_total_std": 33.421,
+      "rain_early_std": 26.422,
+      "rain_late_std": 34.799,
+      "rainy_days_std": 3.232,
+      "heavy_days_std": 0.289,
+      "max_dry_spell_std": 29.488,
+      "water_balance_std": 58.641,
+      "tmean_std": 0.495,
+      "tmax_std": 0.494,
+      "hot_days_std": 6.569
+    },
+    "NALGONDA|Kharif": {
+      "rain_total_mean": 690.292,
+      "rain_early_mean": 365.25,
+      "rain_late_mean": 327.0,
+      "rainy_days_mean": 57.333,
+      "heavy_days_mean": 0.917,
+      "max_dry_spell_mean": 14.083,
+      "water_balance_mean": -1.976,
+      "tmean_mean": 27.759,
+      "tmax_mean": 31.792,
+      "hot_days_mean": 5.917,
+      "rain_total_std": 184.517,
+      "rain_early_std": 94.12,
+      "rain_late_std": 125.081,
+      "rainy_days_std": 12.25,
+      "heavy_days_std": 0.9,
+      "max_dry_spell_std": 3.605,
+      "water_balance_std": 226.581,
+      "tmean_std": 0.478,
+      "tmax_std": 0.616,
+      "hot_days_std": 6.142
+    },
+    "NALGONDA|Rabi": {
+      "rain_total_mean": 53.125,
+      "rain_early_mean": 28.592,
+      "rain_late_mean": 24.533,
+      "rainy_days_mean": 5.833,
+      "heavy_days_mean": 0.0,
+      "max_dry_spell_mean": 78.833,
+      "water_balance_mean": -650.198,
+      "tmean_mean": 25.123,
+      "tmax_mean": 31.183,
+      "hot_days_mean": 25.5,
+      "rain_total_std": 34.719,
+      "rain_early_std": 28.257,
+      "rain_late_std": 34.417,
+      "rainy_days_std": 3.433,
+      "heavy_days_std": 1.0,
+      "max_dry_spell_std": 28.252,
+      "water_balance_std": 56.475,
+      "tmean_std": 0.611,
+      "tmax_std": 0.554,
+      "hot_days_std": 7.514
+    },
+    "NIZAMABAD|Kharif": {
+      "rain_total_mean": 748.642,
+      "rain_early_mean": 480.192,
+      "rain_late_mean": 270.533,
+      "rainy_days_mean": 58.0,
+      "heavy_days_mean": 1.917,
+      "max_dry_spell_mean": 18.5,
+      "water_balance_mean": 124.59,
+      "tmean_mean": 26.608,
+      "tmax_mean": 30.373,
+      "hot_days_mean": 4.667,
+      "rain_total_std": 137.333,
+      "rain_early_std": 134.953,
+      "rain_late_std": 68.89,
+      "rainy_days_std": 10.225,
+      "heavy_days_std": 1.929,
+      "max_dry_spell_std": 4.908,
+      "water_balance_std": 154.642,
+      "tmean_std": 0.388,
+      "tmax_std": 0.509,
+      "hot_days_std": 5.499
+    },
+    "NIZAMABAD|Rabi": {
+      "rain_total_mean": 43.058,
+      "rain_early_mean": 17.458,
+      "rain_late_mean": 25.6,
+      "rainy_days_mean": 4.583,
+      "heavy_days_mean": 0.083,
+      "max_dry_spell_mean": 83.833,
+      "water_balance_mean": -668.291,
+      "tmean_mean": 24.709,
+      "tmax_mean": 30.712,
+      "hot_days_mean": 21.667,
+      "rain_total_std": 34.156,
+      "rain_early_std": 25.745,
+      "rain_late_std": 30.74,
+      "rainy_days_std": 3.579,
+      "heavy_days_std": 0.289,
+      "max_dry_spell_std": 31.042,
+      "water_balance_std": 62.325,
+      "tmean_std": 0.577,
+      "tmax_std": 0.639,
+      "hot_days_std": 6.651
+    },
+    "RANGAREDDI|Kharif": {
+      "rain_total_mean": 611.075,
+      "rain_early_mean": 342.625,
+      "rain_late_mean": 271.35,
+      "rainy_days_mean": 57.667,
+      "heavy_days_mean": 0.667,
+      "max_dry_spell_mean": 13.5,
+      "water_balance_mean": -3.347,
+      "tmean_mean": 25.013,
+      "tmax_mean": 28.956,
+      "hot_days_mean": 1.5,
+      "rain_total_std": 129.915,
+      "rain_early_std": 70.196,
+      "rain_late_std": 75.21,
+      "rainy_days_std": 10.526,
+      "heavy_days_std": 0.778,
+      "max_dry_spell_std": 4.482,
+      "water_balance_std": 156.073,
+      "tmean_std": 0.355,
+      "tmax_std": 0.491,
+      "hot_days_std": 3.06
+    },
+    "RANGAREDDI|Rabi": {
+      "rain_total_mean": 43.733,
+      "rain_early_mean": 19.908,
+      "rain_late_mean": 23.825,
+      "rainy_days_mean": 4.583,
+      "heavy_days_mean": 0.0,
+      "max_dry_spell_mean": 95.583,
+      "water_balance_mean": -694.777,
+      "tmean_mean": 23.7,
+      "tmax_mean": 29.931,
+      "hot_days_mean": 11.167,
+      "rain_total_std": 33.142,
+      "rain_early_std": 25.805,
+      "rain_late_std": 35.238,
+      "rainy_days_std": 3.397,
+      "heavy_days_std": 1.0,
+      "max_dry_spell_std": 27.497,
+      "water_balance_std": 57.958,
+      "tmean_std": 0.509,
+      "tmax_std": 0.422,
+      "hot_days_std": 6.221
+    },
+    "WARANGAL|Kharif": {
+      "rain_total_mean": 862.35,
+      "rain_early_mean": 525.625,
+      "rain_late_mean": 341.442,
+      "rainy_days_mean": 64.25,
+      "heavy_days_mean": 2.083,
+      "max_dry_spell_mean": 14.833,
+      "water_balance_mean": 229.603,
+      "tmean_mean": 27.433,
+      "tmax_mean": 31.145,
+      "hot_days_mean": 6.167,
+      "rain_total_std": 223.744,
+      "rain_early_std": 161.844,
+      "rain_late_std": 92.727,
+      "rainy_days_std": 13.397,
+      "heavy_days_std": 1.929,
+      "max_dry_spell_std": 6.939,
+      "water_balance_std": 249.964,
+      "tmean_std": 0.439,
+      "tmax_std": 0.561,
+      "hot_days_std": 6.132
+    },
+    "WARANGAL|Rabi": {
+      "rain_total_mean": 62.075,
+      "rain_early_mean": 26.675,
+      "rain_late_mean": 35.4,
+      "rainy_days_mean": 6.083,
+      "heavy_days_mean": 0.0,
+      "max_dry_spell_mean": 80.0,
+      "water_balance_mean": -625.301,
+      "tmean_mean": 24.692,
+      "tmax_mean": 30.482,
+      "hot_days_mean": 17.417,
+      "rain_total_std": 35.035,
+      "rain_early_std": 32.181,
+      "rain_late_std": 37.775,
+      "rainy_days_std": 3.175,
+      "heavy_days_std": 1.0,
+      "max_dry_spell_std": 30.145,
+      "water_balance_std": 62.122,
+      "tmean_std": 0.583,
+      "tmax_std": 0.522,
+      "hot_days_std": 6.374
+    }
+  },
+  "weather_note": "Weather features are season anomalies versus 1997-2008 district climatology. Planning uses climatology (zero anomaly) unless a farmer enters seasonal rainfall/temperature.",
+  "permutation_importance_test": {
+    "trend_slope": 0.71,
+    "k_hot_days": 0.37,
+    "lag1_ratio": 0.08,
+    "crop_groundnut": 0.07,
+    "crop_cotton": 0.01,
+    "history_cv": 0.0,
+    "crop_maize": -0.02,
+    "crop_chilli": -0.04,
+    "season_rabi": -0.07,
+    "k_tmean": -0.28,
+    "k_tmax": -0.45
+  },
+  "features": [
+    "crop_maize",
+    "crop_cotton",
+    "crop_chilli",
+    "crop_groundnut",
+    "season_rabi",
+    "k_tmean",
+    "k_tmax",
+    "k_hot_days",
+    "lag1_ratio",
+    "trend_slope",
+    "history_cv"
+  ],
+  "interval_log": [
+    -0.3778,
+    0.3867
+  ],
+  "interval": "5th-95th percentile of rolling-CV log residuals; held-out coverage reported, not guaranteed",
+  "test_interval_coverage": 0.7915,
+  "refit_test": {
+    "mape": 20.97,
+    "median_ape": 18.59,
+    "log_rmse": 0.3038,
+    "per_crop_mape": {
+      "chilli": 25.62,
+      "cotton": 23.98,
+      "groundnut": 24.22,
+      "maize": 21.78,
+      "paddy": 12.85
+    },
+    "rows": 283
+  },
+  "usable": true
+}

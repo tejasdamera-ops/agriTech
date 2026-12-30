@@ -1,0 +1,21 @@
+{
+  "accepted": 422733,
+  "rejected_or_duplicate": 37660,
+  "provenance": "observed",
+  "source_url": "https://data.gov.in/resource/variety-wise-daily-market-prices-data-commodity",
+  "import_date": "2026-12-19",
+  "input_unit": "quintal",
+  "license": "Government Open Data License India",
+  "coverage": "Telangana filtered market rows",
+  "first_date": "2001-12-20",
+  "last_date": "2026-12-18",
+  "markets": 102,
+  "districts": 5,
+  "crop_counts": {
+    "cotton": 74092,
+    "groundnut": 29723,
+    "maize": 92105,
+    "paddy": 218600,
+    "chilli": 8213
+  }
+}

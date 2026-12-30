@@ -1,0 +1,10 @@
+.venv
+**/node_modules
+**/__pycache__
+frontend/dist
+frontend/test-results
+.env
+*.sqlite3
+*.log
+models
+data/raw

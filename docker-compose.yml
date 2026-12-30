@@ -1,0 +1,12 @@
+services:
+  agriplan:
+    build: .
+    ports:
+      - '8000:8000'
+    environment:
+      AGRIPLAN_DB: sqlite:////storage/agriplan.sqlite3
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+    volumes:
+      - plans:/storage
+volumes:
+  plans:

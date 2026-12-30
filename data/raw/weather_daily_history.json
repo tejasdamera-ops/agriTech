@@ -1,0 +1,49 @@
+{
+  "source": "https://open-meteo.com/en/docs/historical-weather-api",
+  "license": "CC BY 4.0",
+  "period": [
+    "1997-01-01",
+    "2020-05-31"
+  ],
+  "variables": "temperature_2m_mean,temperature_2m_max,precipitation_sum,et0_fao_evapotranspiration",
+  "locations": {
+    "WARANGAL": [
+      17.9689,
+      79.5941
+    ],
+    "KARIMNAGAR": [
+      18.4386,
+      79.1288
+    ],
+    "KHAMMAM": [
+      17.2473,
+      80.1514
+    ],
+    "NIZAMABAD": [
+      18.6725,
+      78.0941
+    ],
+    "MAHBUBNAGAR": [
+      16.7488,
+      78.0035
+    ],
+    "ADILABAD": [
+      19.6641,
+      78.532
+    ],
+    "MEDAK": [
+      18.046,
+      78.263
+    ],
+    "NALGONDA": [
+      17.0575,
+      79.2671
+    ],
+    "RANGAREDDI": [
+      17.3,
+      78.2
+    ]
+  },
+  "records": 76968,
+  "note": "District-centre grid point; approximate for district-wide yields."
+}

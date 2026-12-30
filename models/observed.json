@@ -1,0 +1,75 @@
+{
+  "provenance": "observed",
+  "selected": "Random Forest",
+  "models": [
+    {
+      "model": "Seasonal naive",
+      "validation": {
+        "mae": 295.61,
+        "rmse": 588.92,
+        "wape": 11.89
+      },
+      "test": {
+        "mae": 552.94,
+        "rmse": 1523.05,
+        "wape": 15.07
+      }
+    },
+    {
+      "model": "Ridge (NumPy)",
+      "validation": {
+        "mae": 258.27,
+        "rmse": 515.68,
+        "wape": 10.38
+      },
+      "test": {
+        "mae": 469.74,
+        "rmse": 1309.96,
+        "wape": 12.8
+      }
+    },
+    {
+      "model": "Random Forest",
+      "validation": {
+        "mae": 253.06,
+        "rmse": 527.85,
+        "wape": 10.17
+      },
+      "test": {
+        "mae": 457.07,
+        "rmse": 1307.9,
+        "wape": 12.45
+      }
+    },
+    {
+      "model": "XGBoost",
+      "validation": {
+        "mae": 253.71,
+        "rmse": 531.37,
+        "wape": 10.2
+      },
+      "test": {
+        "mae": 468.26,
+        "rmse": 1322.98,
+        "wape": 12.76
+      }
+    }
+  ],
+  "rows": [
+    89779,
+    23713,
+    26876
+  ],
+  "split": {
+    "train_targets_through": "2016-12-01",
+    "validation_targets_through": "2021-12-01",
+    "test_targets_through": "2026-12-01"
+  },
+  "relative_band": 0.20670488564881515,
+  "test_interval_coverage": 0.9011757702038994,
+  "interval": "Empirical 90th percentile of absolute relative validation residuals; test coverage reported; not guaranteed",
+  "max_horizon_months": 12,
+  "usable": true,
+  "source_file": "data\\processed\\observed.csv",
+  "sha256": "966650bb0505ad31474102fa273577282ad741cb3eaffbebf0985c73bec30e25"
+}

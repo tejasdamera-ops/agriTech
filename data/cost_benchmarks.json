@@ -1,0 +1,14 @@
+{
+  "year": "2025-26",
+  "source": "Telangana SLTC Scale of Finance 2025-26, pages 4-6",
+  "url": "https://telanganaslbc.com/wp-content/uploads/SLTC%20Proceedings%20for%20FY%202025-26.pdf",
+  "unit": "INR per acre",
+  "limitation": "Published crop-credit norms are planning proxies for cultivation investment, not surveyed actual farm costs or guarantees of loan approval.",
+  "crops": {
+    "maize": {"irrigated": [34000, 36000], "unirrigated": [28000, 30000]},
+    "groundnut": {"irrigated": [30000, 32000], "unirrigated": [26000, 28000]},
+    "cotton": {"unirrigated": [46000, 48000]},
+    "paddy": {"irrigated": [44000, 46000]},
+    "chilli": {"general": [84000, 86000]}
+  }
+}

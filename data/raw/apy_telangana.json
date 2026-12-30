@@ -1,0 +1,17 @@
+{
+  "provenance": "observed",
+  "publisher": "Directorate of Economics and Statistics, MoA&FW (APY district statistics)",
+  "original_url": "https://data.desagri.gov.in/website/crops-apy-report-web",
+  "retrieved_from": "https://raw.githubusercontent.com/codeMaster-2004/Analying-Crop-Production-Across-India/HEAD/APY.csv",
+  "retrieved": "2026-12-19",
+  "source_sha256": "3c8f451b42b12f1fe2e665f12ec57f0f4ae439d9023d9998f9ad225952c3b7ee",
+  "rows": 2523,
+  "years": [
+    1997,
+    2019
+  ],
+  "units": "area hectares; production tonnes (rice as milled rice, chillies dry) or bales of 170 kg (cotton lint); yield = production/area",
+  "crop_year": "APY crop year Y = agricultural year Y to Y+1 (Kharif Jun-Oct Y, Rabi Nov Y-Mar Y+1)",
+  "license": "Government Open Data License - India (verify on the DES export); mirror is unofficial",
+  "limitations": "1997-2012 rows are undivided Telangana districts reported under Andhra Pradesh; districts were reorganised in Oct 2016, so later rows cover smaller areas under the same names."
+}
